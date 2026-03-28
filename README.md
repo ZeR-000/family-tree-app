@@ -61,28 +61,28 @@ Clone this repository into your local server's document root (e.g., the `htdocs`
 
 ### 4. Folder Structure
 
+```
 family-tree-app/
 ├── config/
-│ └── database.php # PDO Database connection
+│   └── database.php                 # Database connection & PDO setup
 ├── public/
-│ └── index.php # Entry point & Native PHP Router
-└── src/
-├── Controllers/
-│ ├── DashboardController.php
-│ ├── MemberController.php
-│ └── TreeController.php
-├── Models/
-│ └── FamilyMember.php # Database logic and queries
-└── Views/
-├── dashboard/
-│ └── index.php # Statistics grid
-├── members/
-│ └── index.php # Data table, search, and Alpine.js modals
-└── tree/
-└── index.php # Treant.js visualization canvas
+│   └── index.php                    # Main entry point & Native routing logic
+├── src/
+│   ├── Controllers/
+│   │   ├── DashboardController.php  # Handles home page stats & recent members
+│   │   ├── MemberController.php     # Handles member CRUD & searchable dropdowns
+│   │   └── TreeController.php       # Handles Treant.js data formatting & node sizing
+│   ├── Models/
+│   │   └── FamilyMember.php         # Database queries (insert, update, fetch, pagination)
+│   └── Views/
+│       ├── dashboard/
+│       │   └── index.php            # Dashboard UI grid (Tailwind)
+│       ├── members/
+│       │   └── index.php            # Member table, pagination & Alpine.js modal
+│       └── tree/
+│           └── index.php            # Interactive Treant.js family tree canvas
+├── README.md                        # Project documentation
+└── family_tree_app.sql              # MySQL database export file for easy setup
+```
 
 #### the application is still in further development stage, You can develop it yourself based on the needs you want to provide to the general public.
-
-```
-
-```
